@@ -1,0 +1,34 @@
+[
+  {
+    "firstName": "Kurtis",
+    "lastName": "Crona",
+    "email": "Flavio@gmail.com",
+    "password": "1234",
+    "phoneNumber": "01523456366",
+    "address": "Ralphfield"
+  },
+  {
+    "firstName": "Donald",
+    "lastName": "Tillman",
+    "email": "Levi@gmail.com",
+    "password": "1234",
+    "phoneNumber": "01532559767",
+    "address": "East Leann"
+  },
+  {
+    "firstName": "Abbie",
+    "lastName": "Feil",
+    "email": "Delta@gmail.com",
+    "password": "1234",
+    "phoneNumber": "01559392311",
+    "address": "Kreigerworth"
+  },
+  {
+    "firstName": "Gordon",
+    "lastName": "Rutherford",
+    "email": "Freeda@gmail.com",
+    "password": "1234",
+    "phoneNumber": "01530507092",
+    "address": "Shawnee"
+  }
+]
